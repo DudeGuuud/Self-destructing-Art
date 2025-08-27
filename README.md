@@ -1,2 +1,3 @@
-# Self-destructing-Art
-This is a Self-destructing art
+# my-sui-dapp
+
+This is a Next.js Sui dApp project...
