@@ -13,6 +13,8 @@
     "@mysten/dapp-kit": "^0.17.0",
     "@mysten/enoki": "^0.11.0",
     "@mysten/sui": "^1.36.0",
+    "@radix-ui/react-slot": "^1.2.3",
+    "@tailwindcss/postcss": "^4.1.12",
     "@tanstack/react-query": "^5.83.0",
     "axios": "^1.10.0",
     "class-variance-authority": "^0.7.1",
@@ -23,6 +25,7 @@
     "react-dom": "^18.3.1",
     "tailwind-merge": "^2.6.0",
     "tailwindcss-animate": "^1.0.7",
+    "tw-animate-css": "^1.3.7",
     "zod": "^3.25.76"
   },
   "devDependencies": {
@@ -38,7 +41,7 @@
     "jest": "^30.0.4",
     "jest-environment-jsdom": "^30.0.4",
     "postcss": "^8.5.6",
-    "tailwindcss": "^3.4.17",
+    "tailwindcss": "^4.1.12",
     "ts-node": "^10.9.2",
     "typescript": "^5.8.3"
   }
